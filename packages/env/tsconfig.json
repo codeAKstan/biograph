@@ -1,0 +1,3 @@
+{
+  "extends": "@biograph/config/tsconfig.base.json"
+}
